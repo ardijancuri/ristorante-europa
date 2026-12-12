@@ -20,10 +20,12 @@ Run `npm run build` to generate the static site in `dist/` and `npm run preview`
 | Translations | [English](preview/en-desktop.jpg) | [Italian](preview/it-mobile.jpg) · [French menu](preview/fr-menu.jpg) |
 | Speisekarte | [Menu](preview/menu-desktop.jpg) | [Menu](preview/menu-mobile.jpg) |
 | Navigation and categories | | [Navigation](preview/navigation-mobile.jpg) · [Categories](preview/categories-mobile.jpg) |
-| Unsere Geschichte | [Terrace](preview/geschichte.jpg) | [Terrace](preview/geschichte-mobile.jpg) |
+| Unsere Geschichte | [Terrace](preview/geschichte.jpg) · [Watercolor reveal](preview/watercolor-desktop.mp4) | [Terrace](preview/geschichte-mobile.jpg) · [Watercolor reveal](preview/watercolor-mobile.mp4) |
 | Aus unserer Küche | [Gallery](preview/kitchen-desktop.jpg) | [Gallery](preview/kitchen-mobile.jpg) · [Scroll recording](preview/kitchen-mobile.mp4) |
 | Reviews | [Desktop](preview/reviews-desktop.jpg) · [Star hover](preview/reviews-hover.jpg) | [Mobile](preview/reviews-mobile.jpg) |
 | Footer | [Contact and legal links](preview/footer-desktop.jpg) | [Legal links](preview/footer-mobile.jpg) |
+
+The terrace starts as an ink sketch. When a quarter of the illustration is visible, washes of wine red and green spread underneath the lines over 2.4 seconds. The animation resets only after the artwork leaves the viewport. With reduced motion enabled, the finished watercolor appears immediately.
 
 The kitchen photographs fan out with scrolling in browsers that support scroll-driven animations. The full stack is visible without motion when reduced motion is enabled or the browser does not support this feature. Choosing a dish preserves the reader's scroll position.
 

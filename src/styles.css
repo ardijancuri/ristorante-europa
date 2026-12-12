@@ -270,7 +270,9 @@ nav a {
   text-align: center;
 }
 .story-art { align-self: center }
-.story-art img { width: 100% }
+.watercolor { position: relative; isolation: isolate }
+.watercolor img { width: 100% }
+.watercolor canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none }
 .story-art a {
   font-size: clamp(13px, 1.05vw, 23px);
   display: inline-flex;

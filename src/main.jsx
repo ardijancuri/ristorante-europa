@@ -7,6 +7,7 @@ import { Arrow, Label, Logo, Stamp } from './Print'
 import { phone, email, instagram, maps, dishes, reviewers } from './details'
 import Panels, { panelNames } from './Panels'
 import MenuBook from './MenuBook'
+import Watercolor from './Watercolor'
 import './styles.css'
 
 const menuPage = /^\/speisekarte(?:\/index\.html|\/)?$/.test(location.pathname)
@@ -102,8 +103,8 @@ function Poster() {
 function Story() {
   const { t } = useLanguage()
   return <section className="story" id="geschichte">
-    <div className="story-art reveal">
-      <img src="/marktplatz-ink.webp" width="1536" height="1024" alt={t.terrace} loading="lazy"/>
+    <div className="story-art">
+      <Watercolor alt={t.terrace}/>
       <a href={maps} target="_blank" rel="noreferrer">Am Marktplatz 1–3, Herbolzheim <ArrowUpRight size={18}/></a>
     </div>
     <div className="story-text reveal">
