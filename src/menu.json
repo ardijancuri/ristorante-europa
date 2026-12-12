@@ -1,0 +1,294 @@
+[
+  {
+    "title": "Zuppe / Suppen",
+    "page": 1,
+    "items": [
+      {"number": "1", "name": "Minestrone", "description": "italienische Gemüsesuppe", "price": "4,90 €"},
+      {"number": "2", "name": "Zuppa di Pomodoro", "description": "Tomatencremesuppe", "additives": "14", "price": "5,20 €"}
+    ]
+  },
+  {
+    "title": "Antipasti / Vorspeisen",
+    "page": 1,
+    "items": [
+      {"number": "8", "name": "Bruschetta", "price": "8,90 €"},
+      {"number": "9", "name": "Prosciutto e Melone", "description": "Parmaschinken mit Melone", "additives": "4", "price": "12,90 €"},
+      {"number": "10", "name": "Mozzarella con Pomodoro", "description": "Mozzarella mit Tomaten & Basilikum", "price": "10,90 €"},
+      {"number": "11", "name": "Antipasti „Europa“", "description": "gemischter Vorspeisenteller nach Art des Hauses", "additives": "1,4,7", "price": "15,90 €"},
+      {"number": "13", "name": "Insalata „Frutti di Mare“", "price": "14,50 €"},
+      {"number": "15", "name": "Carpaccio", "description": "nach Art des Hauses", "price": "14,90 €"}
+    ]
+  },
+  {
+    "title": "Insalata / Salate",
+    "page": 2,
+    "items": [
+      {"number": "20", "name": "Insalata Verde", "description": "grüner Salat", "price": "6,10 €"},
+      {"number": "21", "name": "Insalata Mista", "description": "gemischter Salat", "price": "7,90 €"},
+      {"number": "22", "name": "Insalata di Pomodoro", "description": "Tomatensalat", "price": "7,90 €"},
+      {"number": "23", "name": "Insalata con Tonno", "description": "Grüner Salat mit Thunfisch, Zwiebeln und Tomaten", "additives": "2", "price": "11,50 €"},
+      {"number": "24", "name": "Insalata „Greca“", "description": "gem. Salat mit Thunfisch, Tomaten, Oliven und Schafskäse", "additives": "2,4,11,7", "price": "15,50 €"},
+      {"number": "25", "name": "Insalata „Italiana“", "description": "gem. Salat mit Artischocken, Schinken, Oliven, Ei, Zwiebeln und Emmentaler Käse", "additives": "1,4,11,7", "price": "15,50 €"},
+      {"number": "26", "name": "Insalata „Nizza“", "description": "Salate der Saison, Tomaten, Zwiebel, Thunfisch, Oliven", "additives": "1,4,11,7", "price": "14,50 €"},
+      {"number": "28", "name": "Salatplatte mit Putenstreifen", "description": "gem. Salat mit Putenstreifen", "price": "17,50 €"}
+    ]
+  },
+  {
+    "title": "Spaghetti",
+    "page": 2,
+    "items": [
+      {"number": "30", "name": "Spaghetti al Pomodoro", "description": "mit Tomatensauce", "price": "9,50 €"},
+      {"number": "31", "name": "Spaghetti Bolognese", "description": "mit Hackfleisch", "price": "12,00 €"},
+      {"number": "32", "name": "Spaghetti „Aglio, Olio e Peperoncino“", "description": "Knoblauch-Spaghetti, scharf mit Cocktailtomaten", "price": "11,50 €"},
+      {"number": "33", "name": "Spaghetti al Pesto", "description": "mit Basilikum & Knoblauch", "price": "14,50 €"},
+      {"number": "34", "name": "Spaghetti alla Carbonara", "description": "Speck, Sahne & Ei", "additives": "14", "price": "14,50 €"},
+      {"number": "35", "name": "Spaghetti „Mafiosi“", "description": "mit Fleischstückchen, Tomaten-Sahne-Sauce, scharf", "additives": "14", "price": "14,90 €"},
+      {"number": "36", "name": "Spaghetti „Frutti di Mare“", "description": "mit Meeresfrüchten", "price": "16,50 €"}
+    ]
+  },
+  {
+    "title": "Rigatoni",
+    "page": 3,
+    "items": [
+      {"number": "38", "name": "Rigatoni Bolognese", "description": "mit Hackfleischsauce", "price": "12,00 €"},
+      {"number": "40", "name": "Rigatoni Quattro Formaggi", "description": "mit vier Käsesorten", "price": "15,50 €"},
+      {"number": "41", "name": "Rigatoni „Arrabbiata“", "description": "Tomatensauce scharf", "price": "11,50 €"}
+    ]
+  },
+  {
+    "title": "Tagliatelle",
+    "page": 3,
+    "items": [
+      {"number": "42", "name": "Tagliatelle „della Casa“", "description": "mit Erbsen, Vorderschinken, frischen Champignons, in Tomaten-Sahne-Sauce", "additives": "4,14", "price": "14,90 €"},
+      {"number": "43", "name": "Tagliatelle „al Salmone“", "description": "mit Lachs", "price": "16,50 €"},
+      {"number": "44", "name": "Tagliatelle „Mare Monti“", "description": "„Wald & Meer“, mit frischen Champignons & Shrimps", "price": "16,50 €"},
+      {"number": "45", "name": "Tagliatelle „Vegetariana“", "description": "mit frischem Gemüse", "price": "15,50 €"}
+    ]
+  },
+  {
+    "title": "Tortellini",
+    "page": 3,
+    "items": [
+      {"number": "46", "name": "Tortellini al Pomodoro", "description": "mit Tomatensauce", "price": "9,50 €"},
+      {"number": "47", "name": "Tortellini „Crema“", "description": "mit Sahnesauce & Schinken", "additives": "4,14", "price": "15,50 €"}
+    ]
+  },
+  {
+    "title": "Al Forno / aus dem Ofen",
+    "page": 4,
+    "items": [
+      {"number": "50", "name": "Lasagne al Forno", "price": "15,90 €"},
+      {"number": "51", "name": "Cannelloni al Forno", "description": "gefüllt mit Hackfleisch, Vorderschinken, Champignons", "additives": "4", "price": "15,90 €"},
+      {"number": "52", "name": "Rigatoni al Forno", "description": "mit Schinken, Champignons, Bolognese", "additives": "4", "price": "15,90 €"}
+    ]
+  },
+  {
+    "title": "Spezialitäten des Hauses",
+    "page": 4,
+    "items": [
+      {"number": "53", "name": "Tris di Pasta", "description": "Tortellini Crema, Rigatoni Bolognese und Tagliatelle al Pesto, ab 2 Personen", "additives": "14", "price": "16,90 €"},
+      {"number": "55", "name": "Ravioli Ricotta e Spinaci", "description": "mit Ricotta & Spinat", "price": "16,50 €"}
+    ]
+  },
+  {
+    "title": "Risotto / Reisgerichte",
+    "page": 4,
+    "items": [
+      {"number": "58", "name": "Risotto „Gamberetti“", "description": "mit Shrimps", "price": "16,50 €"}
+    ]
+  },
+  {
+    "title": "Gnocchi",
+    "page": 4,
+    "items": [
+      {"number": "59", "name": "Gnocchi al Pomodoro", "description": "mit Tomatensauce", "price": "9,50 €"},
+      {"number": "60", "name": "Gnocchi Gorgonzola", "description": "mit Gorgonzolasauce", "additives": "14", "price": "15,50 €"},
+      {"number": "61", "name": "Gnocchi mit Tomaten & Rucola", "price": "14,90 €"}
+    ]
+  },
+  {
+    "title": "Pizza Ø 29 cm",
+    "page": 5,
+    "note": "Alle Pizzas sind mit Mozzarella belegt",
+    "items": [
+      {"number": "70", "name": "Pane", "description": "Pizzabrot", "price": "5,50 €"},
+      {"number": "71", "name": "Napoli", "description": "mit Sardellen, Kapern & Oliven", "additives": "1,4,11,6", "price": "13,90 €"},
+      {"number": "72", "name": "Capricciosa", "description": "mit Salami, Oliven & Peperoni", "additives": "1,4,11,6", "price": "13,90 €"},
+      {"number": "73", "name": "Salami", "additives": "1,4", "price": "11,00 €"},
+      {"number": "74", "name": "Prosciutto", "description": "mit Vorderschinken", "additives": "4", "price": "11,00 €"},
+      {"number": "75", "name": "Cipolla", "description": "mit Zwiebeln", "price": "11,00 €"},
+      {"number": "76", "name": "Paprika", "additives": "1", "price": "11,00 €"},
+      {"number": "77", "name": "Funghi", "description": "mit frischen Champignons", "price": "11,00 €"},
+      {"number": "78", "name": "Capri", "description": "mit Salami & frischen Champignons", "additives": "1,4", "price": "12,50 €"},
+      {"number": "79", "name": "Fiorentina", "description": "mit Vorderschinken & frischen Champignons", "additives": "4", "price": "12,90 €"},
+      {"number": "80", "name": "Margherita", "description": "mit Tomaten & Käse", "price": "9,50 €"},
+      {"number": "81", "name": "Strammer Max", "description": "mit Vorderschinken & Spiegelei", "additives": "4", "price": "12,50 €"},
+      {"number": "82", "name": "Quattro Stagioni", "description": "mit Champignons, Salami, Vorderschinken, Artischocken & Spargel", "additives": "1,4,11", "price": "14,90 €"},
+      {"number": "83", "name": "Tonno", "description": "mit Thunfisch", "additives": "2", "price": "13,50 €"},
+      {"number": "84", "name": "Vegetariana", "description": "Spargel, Paprika, frische Champignons & Artischocken", "additives": "1", "price": "14,50 €"},
+      {"number": "85", "name": "Salmone", "description": "mit Lachs & Spinat", "price": "15,90 €"},
+      {"number": "86", "name": "Calzone", "description": "Pizzatasche gefüllt mit Champignons & Vorderschinken", "additives": "4", "price": "13,90 €"},
+      {"number": "87", "name": "Diavola", "description": "mit scharfer Salami & Peperoni", "additives": "1,4", "price": "14,00 €"},
+      {"number": "88", "name": "Rucola", "description": "mit Rucola, Parmaschinken & Parmesankäse", "additives": "4", "price": "15,90 €"},
+      {"number": "89", "name": "Parigina", "description": "mit Gorgonzolakäse & Spinat", "price": "14,90 €"},
+      {"number": "90", "name": "Venezia", "description": "mit Thunfisch & Zwiebel", "price": "14,50 €"},
+      {"number": "91", "name": "Quattro Formaggi", "description": "vier versch. Käsesorten", "additives": "4", "price": "15,00 €"},
+      {"number": "92", "name": "Frutti di Mare", "description": "mit Meeresfrüchten", "price": "15,50 €"},
+      {"number": "93", "name": "Foresta Nera", "description": "frische Champignons, Speck, Zwiebel", "additives": "4", "price": "14,00 €"},
+      {"number": "94", "name": "Rustica", "description": "mit Parmaschinken & frischen Champignons", "additives": "4", "price": "14,00 €"},
+      {"number": "95", "name": "Hawaii", "description": "mit Vorderschinken & Ananas", "additives": "2,4", "price": "13,90 €"}
+    ]
+  },
+  {
+    "title": "Vom Schwein",
+    "page": 6,
+    "items": [
+      {"number": "100", "name": "Paniertes Schnitzel", "description": "mit Pommes & Salat", "price": "18,90 €"},
+      {"number": "101", "name": "Saltimbocca alla Romana", "description": "mit Nudeln & Beilagensalat", "price": "21,00 €"},
+      {"number": "102", "name": "Bistecca „Café de Paris“", "description": "mit Pommes & Beilagensalat", "price": "22,50 €"},
+      {"number": "104", "name": "Piccata Milanese", "description": "mit Spaghetti & Salat", "price": "22,50 €"}
+    ]
+  },
+  {
+    "title": "Vom Rind",
+    "page": 6,
+    "items": [
+      {"number": "107", "name": "Rumpsteak", "description": "mit Pommes & Salat", "price": "28,90 €"},
+      {"number": "110", "name": "Rumpsteak al Pepe Verde", "description": "Pfeffersteak mit Kroketten & Salat", "price": "29,90 €"},
+      {"number": "111", "name": "Rumpsteak „Foresta Nera“", "description": "Schwarzwälder Art, mit Zwiebeln, Speck, frischen Champignons, Pommes & Salat", "price": "29,90 €"},
+      {"number": "112", "name": "Bistecca al Gorgonzola", "description": "mit Bandnudeln & Salat", "price": "31,00 €"}
+    ]
+  },
+  {
+    "title": "Specialità di Pesce / Fischspezialitäten",
+    "page": 6,
+    "items": [
+      {"number": "114", "name": "Calamari alla Griglia", "description": "Tintenfischtube, gegrillt, mit Broccoli & Salat", "price": "21,50 €"},
+      {"number": "116", "name": "Salmone alla Griglia", "description": "Lachs gegrillt, mit Broccoli & Salat", "price": "24,90 €"},
+      {"number": "117", "name": "Grigliata Mista di Pesce", "description": "gemischte Fischplatte, gegrillt, mit Broccoli & Salat", "price": "33,00 €"},
+      {"number": "119", "name": "Orata alla Griglia", "description": "Dorade auf Spinatbett, mit Spaghetti Aglio e Olio, Salat", "price": "25,50 €"}
+    ]
+  },
+  {
+    "title": "Alkoholfreie Getränke",
+    "page": 7,
+    "items": [
+      {"number": "180", "name": "Coca-Cola", "description": "0,2 l", "additives": "1,2", "price": "3,10 €"},
+      {"number": "181", "name": "Coca-Cola", "description": "0,4 l", "additives": "1,2", "price": "4,40 €"},
+      {"number": "182", "name": "Fanta", "description": "0,2 l", "additives": "1,5", "price": "3,10 €"},
+      {"number": "183", "name": "Fanta", "description": "0,4 l", "additives": "1,5", "price": "4,40 €"},
+      {"number": "184", "name": "Sprite", "description": "0,2 l", "price": "3,10 €"},
+      {"number": "185", "name": "Sprite", "description": "0,4 l", "price": "4,40 €"},
+      {"number": "186", "name": "Spezi", "description": "0,2 l", "additives": "1,2,5", "price": "3,10 €"},
+      {"number": "187", "name": "Spezi", "description": "0,4 l", "additives": "1,2,5", "price": "4,40 €"},
+      {"number": "188", "name": "Bonaqua Tafelwasser", "description": "0,2 l", "price": "2,50 €"},
+      {"number": "189", "name": "Bonaqua Tafelwasser", "description": "0,4 l", "price": "3,70 €"},
+      {"number": "191", "name": "San Pellegrino Mineralwasser", "description": "0,5 l", "price": "4,50 €"},
+      {"number": "192", "name": "Orangensaft", "description": "0,2 l", "price": "3,30 €"},
+      {"number": "193", "name": "Orangensaft", "description": "0,4 l", "price": "4,50 €"},
+      {"number": "194", "name": "Apfelsaft", "description": "0,2 l", "price": "3,30 €"},
+      {"number": "195", "name": "Apfelsaft", "description": "0,4 l", "price": "4,50 €"},
+      {"number": "196", "name": "Apfelsaftschorle", "description": "0,2 l", "price": "3,10 €"},
+      {"number": "197", "name": "Apfelsaftschorle", "description": "0,4 l", "price": "4,40 €"},
+      {"number": "198", "name": "Johannisbeersaftschorle", "description": "0,2 l", "price": "3,10 €"},
+      {"number": "199", "name": "Johannisbeersaftschorle", "description": "0,4 l", "price": "4,40 €"},
+      {"number": "201", "name": "Schweppes Bitter Lemon", "description": "0,2 l", "additives": "3", "price": "3,30 €"},
+      {"number": "202", "name": "Schweppes Bitter Lemon", "description": "0,4 l", "additives": "3", "price": "4,40 €"}
+    ]
+  },
+  {
+    "title": "Spirituosen",
+    "page": 8,
+    "items": [
+      {"number": "150", "name": "Campari Soda", "description": "4 cl", "additives": "1", "price": "5,90 €"},
+      {"number": "250", "name": "Campari Orange", "description": "4 cl", "additives": "1", "price": "5,90 €"},
+      {"number": "151", "name": "Martini", "description": "5 cl", "price": "4,00 €"},
+      {"number": "152", "name": "Cynar", "description": "2 cl", "price": "4,00 €"},
+      {"number": "153", "name": "Averna", "description": "2 cl", "price": "4,50 €"},
+      {"number": "154", "name": "Ramazzotti", "description": "2 cl", "price": "4,50 €"},
+      {"number": "155", "name": "Fernet-Branca", "description": "2 cl", "price": "4,10 €"},
+      {"number": "157", "name": "Marsala", "description": "2 cl", "additives": "1", "price": "3,50 €"},
+      {"number": "158", "name": "Sambuca", "description": "2 cl", "price": "4,00 €"},
+      {"number": "159", "name": "Vecchia Romana", "description": "2 cl", "price": "5,50 €"},
+      {"number": "160", "name": "Grappa", "description": "2 cl", "price": "5,50 €"},
+      {"number": "162", "name": "Williams", "description": "2 cl", "price": "4,00 €"},
+      {"number": "156", "name": "Amaretto", "description": "2 cl", "additives": "1", "price": "4,00 €"}
+    ]
+  },
+  {
+    "title": "Warme Getränke",
+    "page": 8,
+    "items": [
+      {"number": "164", "name": "Tasse Kaffee", "price": "2,90 €"},
+      {"number": "165", "name": "Tasse Espresso", "price": "2,50 €"},
+      {"number": "166", "name": "Tasse Cappuccino", "price": "3,30 €"},
+      {"number": "169", "name": "Latte Macchiato", "price": "3,90 €"},
+      {"number": "167", "name": "Glas Tee", "price": "3,10 €"}
+    ]
+  },
+  {
+    "title": "Bier vom Fass",
+    "page": 8,
+    "items": [
+      {"number": "170", "name": "Fürstenberg Pils", "description": "0,3 l", "price": "3,20 €"},
+      {"number": "171", "name": "Fürstenberg Pils", "description": "0,4 l", "price": "3,90 €"}
+    ]
+  },
+  {
+    "title": "Flaschenbiere",
+    "page": 8,
+    "items": [
+      {"number": "172", "name": "Fürstenberg Hefeweizen Hell", "description": "0,5 l", "price": "4,90 €"},
+      {"number": "173", "name": "Fürstenberg Kristallweizen", "description": "0,5 l", "price": "4,90 €"},
+      {"number": "175", "name": "Fürstenberg Alkoholfrei", "description": "0,33 l", "price": "3,90 €"},
+      {"number": "176", "name": "Erdinger Weizen Alkoholfrei", "description": "0,5 l", "price": "4,90 €"}
+    ]
+  },
+  {
+    "title": "Offene Weine · Rot / Rosé",
+    "page": 9,
+    "items": [
+      {"number": "130", "name": "Lambrusco", "description": "0,25 l", "price": "6,90 €"},
+      {"number": "131", "name": "Montepulciano", "description": "0,25 l", "price": "7,10 €"},
+      {"number": "132", "name": "Valpolicella", "description": "0,25 l", "price": "7,10 €"},
+      {"number": "133", "name": "Barbera", "description": "0,25 l", "price": "7,10 €"},
+      {"number": "136", "name": "Nero d’Avola", "description": "0,25 l", "price": "7,90 €"},
+      {"number": "134", "name": "Rosato", "description": "0,25 l", "price": "7,10 €"}
+    ]
+  },
+  {
+    "title": "Offene Weine · Weiß",
+    "page": 9,
+    "items": [
+      {"number": "135", "name": "Frascati", "description": "0,25 l", "price": "6,90 €"},
+      {"number": "138", "name": "Pinot Grigio", "description": "0,25 l", "price": "7,50 €"},
+      {"number": "139", "name": "Weinschorle", "description": "0,25 l · weiß oder rot", "price": "3,50 €"}
+    ]
+  },
+  {
+    "title": "Sekt & Champagner",
+    "page": 9,
+    "items": [
+      {"number": "140", "name": "Prosecco", "description": "0,75 l", "price": "27,00 €"},
+      {"number": "142", "name": "Glas Prosecco", "description": "0,2 l", "price": "5,00 €"},
+      {"number": "143", "name": "Moët & Chandon", "description": "0,75 l · Champagne Brut Impérial", "price": "99,00 €"},
+      {"number": "144", "name": "Prosecco Aperol", "description": "0,25 l", "additives": "1", "price": "7,50 €"},
+      {"number": "147", "name": "Hugo", "description": "0,25 l", "price": "7,50 €"}
+    ]
+  },
+  {
+    "title": "Unsere Empfehlung",
+    "page": 9,
+    "items": [
+      {"name": "Valpolicella Ripasso", "description": "Rot / Rosé", "price": ""},
+      {"name": "Amarone della Valpolicella", "description": "Rot / Rosé", "price": ""},
+      {"name": "Barbaresco", "description": "Rot / Rosé", "price": ""},
+      {"name": "Brunello di Montalcino", "description": "Rot / Rosé", "price": ""},
+      {"name": "Chianti Classico", "description": "Rot / Rosé", "price": ""},
+      {"name": "Rosa del Golfo", "description": "Rot / Rosé", "price": ""},
+      {"name": "Sauvignon blanc", "description": "Weiß", "price": ""},
+      {"name": "Pinot Grigio", "description": "Weiß", "price": ""},
+      {"name": "GOSSET Champagne Brut Excellence 12%", "description": "Champagner", "price": ""}
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+html:has(dialog[open]) { overflow: hidden }
+.panel {
+  padding: 0;
+  width: min(94vw, 620px);
+  max-width: 100vw;
+  max-height: 92dvh;
+  overscroll-behavior: contain;
+  border: 0;
+  color: var(--ink);
+  background: var(--cream);
+  scrollbar-color: #b79b77 transparent;
+  scrollbar-width: thin;
+  border-radius: 5px;
+}
+.panel[open] { animation: appear .4s var(--ease) backwards }
+.panel::backdrop { background: #241716ac; backdrop-filter: blur(6px) }
+.panel-inner {
+  isolation: isolate;
+  position: relative;
+  padding: 0 44px 48px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.panel-inner::before {
+  position: absolute;
+  content: '';
+  inset: 0;
+  background: var(--grain);
+  opacity: .06;
+  z-index: -1;
+}
+.panel-top {
+  height: 36px;
+  margin: 0 -28px;
+  display: flex;
+  justify-content: flex-end;
+  position: sticky;
+  pointer-events: none;
+  top: 0;
+  z-index: 4;
+}
+.panel .round { width: 42px; height: 42px }
+.panel .close { pointer-events: all; margin-top: 16px; color: var(--cream); background-color: var(--ink); border: 0 }
+.panel .close:is(:hover, :focus-visible) { background-color: var(--red) }
+.panel .close:focus-visible { outline-color: var(--red) }
+.panel-top.scrolled {
+  margin-inline: -44px;
+  padding-inline: 18px;
+  align-items: center;
+  background: var(--cream);
+  box-shadow: 0 1px 0 var(--line);
+  height: 60px;
+  margin-bottom: -24px;
+  pointer-events: auto;
+}
+.panel-top.scrolled .close { margin-top: 0 }
+.to-top { margin-right: auto }
+.panel h2 {
+  color: var(--red);
+  font-size: clamp(42px, 5.8vw, 68px);
+  margin: 16px 0 28px;
+}
+.panel h3 { font-size: 32px; margin-bottom: 14px }
+.panel .label { font-size: 12px; margin-top: 18px }
+.panel .button { min-height: 51px; font-size: 15px }
+.text-link { display: inline-flex; gap: .48em; font-size: 14px; font-weight: 700; align-items: center; justify-content: center; padding: 10px 0 }
+.text-link:hover { color: var(--red); text-decoration: underline; text-underline-offset: .24em }
+.reservation h2 { max-width: 8em; margin: 20px auto 22px; line-height: .95 }
+.reservation > p { max-width: 370px; margin: auto; text-wrap: balance }
+.reservation .button { display: flex; margin: 26px auto 2px; max-width: 100%; width: fit-content; font-size: 21px; min-height: 58px }
+.hours { padding-block: 25px; border-block: 1px solid var(--line); margin: 22px 0 16px; font-size: 15px; line-height: 1.75 }
+form, .draft, .notice { text-align: left }
+form label { display: block; text-align: left; font-size: 14px; font-weight: 750; margin: 16px 0 }
+input, textarea, select {
+  display: block;
+  border: 1px solid #534a3580;
+  padding: .65em .78em;
+  background: #fff7e6ad;
+  border-radius: 4px;
+  width: 100%;
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: 500;
+}
+textarea { resize: vertical }
+input:focus, textarea:focus, select:focus { outline: 2px solid var(--ink); outline-offset: 1px }
+.inquiry h2 { font-size: clamp(39px, 5.3vw, 60px) }
+.inquiry .button { margin: 24px auto 0; display: flex; width: fit-content }
+.inquiry small { display: block; text-align: center; max-width: 370px; margin: 14px auto 0 }
+.letter { white-space: pre-wrap; margin-top: 20px; font-size: 15px; padding: 18px; border-block: 1px solid var(--line); user-select: all }
+.draft div { display: flex; margin-top: 10px; justify-content: center; gap: 25px }
+.notice { padding-top: 12px }
+.notice h2 { font-size: clamp(39px, 5.8vw, 61px) }
+.notice h3 { margin-top: 1.6em; font-size: 28px; hyphens: auto }
+.notice a { text-decoration: underline; text-underline-offset: .19em }
+.notice p { margin: .6em 0; font-weight: 450; line-height: 1.6 }
+
+@media (max-width: 680px) {
+  .panel { width: 95vw; max-height: 96dvh }
+  .panel-inner { padding: 0 5vw 34px }
+  .panel-top { margin-inline: calc(12px - 5vw); height: 50px }
+  .panel .panel-top.scrolled { margin-inline: -5vw; margin-bottom: -10px; padding-inline: 5vw 12px }
+  .panel .close { margin-top: 12px }
+  .panel .label { margin-top: 8px; font-size: 11px }
+  .panel h2 { margin-bottom: 20px }
+  .panel .button { font-size: 14px }
+  .panel .button.red { padding-inline: 1.25em }
+  .reservation .button { font-size: 18px }
+  .reservation p { font-size: 15px }
+  .hours { padding-block: 21px }
+  .hours p { font-size: 14px }
+  .notice { padding-top: 0 }
+  .notice h2 { font-size: min(12vw,48px) }
+  .inquiry .button { padding-inline: .9em; gap: .64em }
+}

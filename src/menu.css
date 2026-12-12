@@ -1,0 +1,273 @@
+/* The serving tray leads into the courses, with a sticky index for long lists. */
+.menu-cover {
+  --title-scale: 1;
+  display: grid;
+  align-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 3.2vw 0 3.8vw calc(2 * var(--margin));
+  min-height: 23vw;
+  gap: 2.5vw;
+}
+.menu-cover:lang(en) { --title-scale: 1.06 }
+.menu-cover:is(:lang(it), :lang(fr)) { --title-scale: 1.18 }
+.menu-cover h1 {
+  width: fit-content;
+  font-size: calc(12vw * var(--title-scale));
+  color: var(--red);
+  letter-spacing: -.03em;
+  margin-left: -.018em;
+  animation: appear .6s var(--ease) backwards;
+}
+.menu-cover h1 em { letter-spacing: -.025em; margin-inline-start: .01em }
+.menu-cover img {
+  position: absolute;
+  width: 42vw;
+  right: -1vw;
+  align-self: center;
+  pointer-events: none;
+  animation: serve .78s var(--ease) backwards;
+}
+@keyframes serve { from { transform: translateX(16%); opacity: 0 } }
+.order, .order strong {
+  display: flex;
+  align-items: center;
+  gap: .85em;
+  font: 510 clamp(14px,1.05vw,22px)/1.4 var(--sans);
+}
+.order { width: fit-content; min-height: 44px; animation: appear .56s .09s var(--ease) backwards }
+.order strong { gap: .45em; color: var(--red); font-weight: 680 }
+.order svg { width: 1.1em }
+.order:is(:hover, :focus-visible), .order:is(:hover, :focus-visible) strong { color: var(--green) }
+.menu-spread {
+  margin: 0 calc(2 * var(--margin));
+  padding: 1.75vw 0 8vw;
+  display: grid;
+  grid-template-columns: 26.5% minmax(0,1fr);
+  align-items: start;
+  gap: 8vw;
+}
+.index {
+  position: sticky;
+  top: 2.1vw;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  max-height: calc(100svh - 4.2vw);
+  overflow: auto;
+  padding: 4px;
+  margin: -4px;
+  scrollbar-width: thin;
+}
+.index :focus-visible { outline-offset: -2px }
+.index .search {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  padding-inline: 1.15em;
+  border-radius: 40px;
+  color: var(--ink);
+  font-size: clamp(14px, 1vw, 20px);
+}
+.search:focus-within { outline: 1px solid var(--green); border-color: var(--green) }
+.index .search input {
+  margin: 0;
+  background: none;
+  border: 0;
+  outline: none;
+  min-width: 0;
+  padding: .76em 0 .76em .6em;
+  line-height: 1.5;
+  font: inherit;
+  appearance: none;
+}
+.search input::-webkit-search-cancel-button { display: none }
+.search input::placeholder { color: #635d55; opacity: 1 }
+.search button { padding: 9px; margin-inline: -7px }
+@media (min-width: 841px) {
+  .search input:placeholder-shown + button { display: none }
+}
+.search svg, .categories svg { flex-shrink: 0 }
+.categories { margin: 1.35vw 0; flex-shrink: 0 }
+.categories button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  padding: .5em 0;
+  font: 400 clamp(25px,2.1vw,48px)/1.16 var(--serif);
+  letter-spacing: -.01em;
+  transition: color .25s;
+}
+.categories button span, .category-option span, .item-number {
+  font: 520 clamp(12px,.92vw,18px)/1.2 var(--sans);
+  color: var(--red);
+  min-width: 2.6em;
+  font-variant-numeric: tabular-nums;
+}
+.categories svg { margin-left: auto; width: .95em; opacity: 0; transform: translateX(-7px); transition: opacity .3s,transform .35s var(--ease); stroke-width: 1.3 }
+.categories button[aria-pressed=true] { color: var(--red); font-style: italic }
+.categories button:not([aria-pressed=true]):is(:hover, :focus-visible) { color: var(--green) }
+.categories button:is(:hover, [aria-pressed=true]) svg { opacity: 1; transform: none }
+.choose-category, .open-search { display: none }
+.menu-content { animation: appear .36s var(--ease) backwards }
+.search-result { margin: 0 auto 24px; overflow-wrap: anywhere }
+.search-result .text-link { color: var(--red); text-decoration: underline }
+.menu-section + .menu-section { margin-top: max(40px,3vw) }
+.menu-section h2 {
+  font: 400 italic clamp(42px,4vw,90px)/1 var(--serif);
+  color: var(--red);
+  margin-bottom: .35em;
+  letter-spacing: -.02em;
+  overflow-wrap: anywhere;
+}
+.menu-section > p { margin: -.35em 0 1.4em }
+.menu-section ul { margin: 0; padding: 0; list-style: none }
+.menu-section li { display: flex; padding: .88vw 0; align-items: baseline; gap: .4em; font-size: clamp(15px,1.1vw,22px) }
+.item-details { flex: 1; min-width: 0 }
+.item-line { display: flex; align-items: baseline; gap: 1em }
+.item-line > div { max-width: 78%; line-height: 1.15; overflow-wrap: anywhere }
+.item-details strong, .item-price { font: 400 clamp(25px,2.05vw,48px)/1.13 var(--serif); letter-spacing: -.012em }
+.item-details p { font-size: .98em; line-height: 1.4; margin-top: .35em; color: #554d45; max-width: 80% }
+.item-details sup { margin-left: .4em; font: 540 .75em var(--sans); color: var(--red) }
+.item-price { white-space: nowrap; margin-left: auto; font-size: clamp(22px,1.82vw,42px) }
+.leader {
+  flex: 1;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, #5a423883 0 1px, transparent 1px 5px);
+}
+.legend { border-block: 1px solid var(--line); font-size: clamp(14px,1.03vw,22px); margin-top: 3.1vw }
+.legend summary { font-weight: 580; cursor: pointer; padding-block: 1.2em }
+.legend div { margin: .2em auto .95em }
+.legend > p { margin-bottom: 1.3em }
+.legend b { display: inline-block; width: 2em }
+.next-course { margin-top: 2.4em; color: var(--red) }
+.next-course::after { content: none }
+.next-course:is(:hover, :focus-visible) { color: var(--green) }
+@media (max-width: 1100px) {
+  .menu-cover { padding: 4vw 0 5vw var(--margin) }
+  .menu-cover h1 { font-size: calc(13vw * var(--title-scale)) }
+  .menu-spread { margin: 0 var(--margin); padding: 2vw 0 7vw; gap: 5vw; grid-template-columns: 30% minmax(0,1fr) }
+  .categories button span { min-width: 2em }
+  .categories svg { width: .85em }
+  .menu-section li { padding: 12px 0 }
+  .index .search { padding-inline: 12px; font-size: 13px }
+}
+@media (max-width: 840px) {
+  .menu-cover { padding-block: 5vw; gap: 3vw }
+  .menu-cover h1 { font-size: calc(13.3vw * var(--title-scale)) }
+  .menu-spread { display: block; padding: 0 0 70px }
+  .index {
+    top: 0;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 14px;
+    padding: 10px var(--margin);
+    margin: 0 calc(-1 * var(--margin)) 24px;
+    background: var(--cream);
+    max-height: none;
+    overflow: visible;
+  }
+  .index .search {
+    display: none;
+    grid-column: 1/-1;
+    font-size: 16px;
+    padding-inline: 17px;
+    min-height: 48px;
+  }
+  .index .search input { padding-block: 9px }
+  .categories { display: none }
+  .open-search, .category-trigger {
+    display: flex;
+    align-items: center;
+    height: 48px;
+    border-radius: 30px;
+  }
+  .open-search { justify-content: center; width: 48px; background: var(--red); color: var(--cream); transition: background-color .25s }
+  .open-search:is(:hover, :focus-visible) { background: var(--green) }
+  .index .open-search:focus-visible { outline-offset: 3px; outline-color: var(--green) }
+  .index[data-search=true] .search { display: flex }
+  .index[data-search=true] :is(.open-search,.choose-category) { display: none }
+  .choose-category { position: relative; display: block; min-width: 0 }
+  .category-trigger {
+    justify-content: space-between;
+    width: 100%;
+    font: 400 clamp(23px, 4vw, 27px)/1.1 var(--serif);
+    letter-spacing: -.01em;
+    color: var(--red);
+    border: 1px solid var(--line);
+    padding-inline: 19px 16px;
+  }
+  .category-trigger svg { transition: transform .26s var(--ease) }
+  .category-trigger[aria-expanded=true] { border-color: var(--red) }
+  .category-trigger[aria-expanded=true] svg { transform: rotate(180deg) }
+  .category-options {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+    max-height: var(--available-height);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--cream);
+    border: 1px solid var(--line);
+    box-shadow: 0 8px 24px #341d151c;
+    border-radius: 17px;
+    padding: 6px;
+    transform-origin: top;
+    animation: unfold .22s var(--ease);
+  }
+  .category-options[data-above=true] { top: auto; bottom: calc(100% + 8px); transform-origin: bottom }
+  @keyframes unfold { from { opacity: 0; transform: scaleY(.94) } }
+  .category-option {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 11px;
+    min-height: 46px;
+    font: 400 clamp(22px, 4vw, 26px)/1.2 var(--serif);
+    letter-spacing: -.012em;
+    text-align: left;
+  }
+  .category-option span { min-width: 2.2em; font-style: normal }
+  .category-option svg { margin-left: auto; width: 17px }
+  .category-option:focus-visible, .category-option:hover { background: color-mix(in srgb, var(--green) 8%, transparent) }
+  .category-option[aria-pressed=true] { color: var(--red); background: #80262212; font-style: italic }
+  .menu-section li { gap: 4px }
+  .item-number { min-width: 2em }
+  .item-line { gap: .6em }
+  .legend { margin-top: 32px }
+  .menu-section h2 { font-size: 38px }
+}
+@media (max-width: 650px) {
+  .menu-cover {
+    padding: 5vw 0 4vw var(--margin);
+    grid-template-columns: 44vw minmax(0,1fr);
+    gap: 5.5vw 0;
+    align-items: center;
+  }
+  .menu-cover:is(:lang(it), :lang(fr)) { --title-scale: 1.28 }
+  .menu-cover h1 { font-size: calc(23.5vw * var(--title-scale)); grid-column: 1/-1; justify-self: center; margin-right: var(--margin) }
+  .menu-cover img { position: static; width: 54vw; max-width: none }
+  .order { align-items: flex-start; gap: 4px; flex-direction: column; font-size: clamp(12px,3.2vw,16px) }
+  .order strong { font-size: clamp(16px,4.35vw,21px) }
+  .menu-section > p { font-size: .9rem }
+  .item-details strong { font-size: 23px }
+  .item-details p { max-width: 100%; font-size: 14px }
+  .item-details sup { font-size: 10px; display: inline-block }
+  .item-price { font-size: 20px }
+  .item-line > div { max-width: 71% }
+  .menu-section h2 { font-size: 36px }
+}
+@media (max-width: 375px) {
+  .index { gap: 9px }
+  .category-option { font-size: 20px; padding-inline: 8px }
+  .category-option span { min-width: 1.9em }
+}
+@media (max-width: 840px) and (max-height: 620px) {
+  .category-option { font-size: 20px; min-height: 40px; padding-block: 6px }
+}
