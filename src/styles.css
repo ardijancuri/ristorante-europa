@@ -296,13 +296,14 @@ nav a {
   --line: #fbebd785;
 }
 .kitchen {
+  position: relative;
   background: var(--green);
   display: grid;
   grid-template-columns: 1.05fr 1fr;
   gap: 6.5vw;
   align-items: center;
   padding: 8.1vw 8.8vw;
-  overflow: clip;
+  overflow-x: clip;
 }
 .kitchen .label { justify-content: flex-start }
 .kitchen .fleur:first-child { display: none }
@@ -354,7 +355,6 @@ nav a {
 
 /* Reviews and address */
 .reviews {
-  position: relative;
   text-align: center;
   padding: max(82px, 7.8vw) var(--margin) 7.8vw;
   scroll-margin-top: max(66px, 7vw);
@@ -545,7 +545,7 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .invitation .underlined { font-size: 12px; margin-top: 13px }
   .seal { top: 40.25%; left: 83.5%; width: min(18.7vw,99px) }
   .checks { --square: 9px }
-  .story { padding: 72px 7vw; grid-template-columns: minmax(0, 1fr); gap: 42px }
+  .story { padding: 72px 7vw 112px; grid-template-columns: minmax(0, 1fr); gap: 42px }
   @media (prefers-reduced-motion: no-preference) {
     .story { padding-top: clamp(120px, 34vw, 152px) }
   }
@@ -553,14 +553,14 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .story-text h2 { font-size: clamp(56px,14vw,79px) }
   .story-text p { font-size: 16px }
   .story-text .underlined { margin-top: 8px }
-  .kitchen { padding: clamp(44px,7svh,72px) var(--margin); grid-template-columns: 1fr; gap: 0 }
+  .kitchen { padding: 78px var(--margin) clamp(44px,7svh,72px); grid-template-columns: 1fr; gap: 0; scroll-margin-top: 66px }
   .kitchen-copy { display: contents }
   .kitchen-heading { text-align: center }
   .kitchen .label { justify-content: center }
   .kitchen .fleur:first-child { display: block }
   .kitchen h2 { font-size: clamp(42px,13.5vw,76px); margin: .35em 0 .92em }
   .kitchen .underlined { margin-top: 21px; justify-self: center }
-  .photographs { grid-row: 2; width: min(76%, 375px, 35svh); margin-bottom: clamp(60px, 8svh, 76px) }
+  .photographs { grid-row: 2; width: min(76%, 375px, 35svh); margin-bottom: clamp(28px, 4.5svh, 42px) }
   .photographs button { aspect-ratio: 1.03 }
   .dish-list {
     display: grid;
@@ -599,7 +599,7 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .dish-caption, .selected .dish-caption { grid-area: 2/1/3/-1; grid-template-rows: 1fr; align-items: start }
   .dish-caption[aria-hidden=true] { pointer-events: none; visibility: hidden }
   .dish-caption p { margin: 0 auto; text-align: center; text-wrap: balance; max-width: min(100%, 24em); font-size: 15px }
-  .reviews { padding-bottom: 68px }
+  .reviews { padding-block: 68px; scroll-margin-top: 0 }
   .stars { margin: 28px auto 16px }
   .quote-area { min-height: 246px }
   blockquote { font-size: clamp(29px,7.4vw,36px) }
@@ -623,7 +623,7 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .reserve { padding-inline: 1em }
 }
 @media (max-width: 740px) and (max-height: 630px) {
-  .kitchen { padding-block: 32px }
+  .kitchen { padding-block: 64px 32px }
   .kitchen h2 { margin-bottom: .65em }
   .kitchen .underlined { margin-top: 14px }
 }
@@ -640,11 +640,8 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .mobile-nav nav a { font-size: clamp(29px, min(6.1vw, 10.25svh), 48px); padding-block: .16em }
   .mobile-contact { align-self: center; gap: 5px }
 }
-/* A single strand travels from the tray to the top of the reviews. */
+/* The plate straddles the kitchen's lower edge on desktop and upper edge on phones. */
 .home { position: relative }
-@media (max-width: 740px) {
-  .kitchen { padding-bottom: 134px }
-}
 .spaghetti-thread, .landing-dish {
   position: absolute;
   pointer-events: none;
@@ -672,11 +669,14 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   opacity: .48;
 }
 .landing-dish {
-  top: 0;
+  top: 100%;
   left: 50%;
   translate: -50% -57%;
   width: clamp(166px, 17.5vw, 340px);
   filter: url('#waiter-ink');
+}
+@media (max-width: 740px) {
+  .landing-dish { top: 0 }
 }
 @media (prefers-reduced-motion: reduce) {
   .spaghetti-thread > :is(g, use) { display: none }

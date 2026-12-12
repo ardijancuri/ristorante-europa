@@ -26,7 +26,7 @@ Run `npm run build` to generate the static site in `dist/` and `npm run preview`
 | Reviews | [Desktop](preview/reviews-desktop.jpg) · [Star hover](preview/reviews-hover.jpg) | [Mobile](preview/reviews-mobile.jpg) |
 | Footer | [Contact and legal links](preview/footer-desktop.jpg) | [Legal links](preview/footer-mobile.jpg) |
 
-One end of a spaghetti strand stays attached to the pasta on the waiter’s tray. As the reader scrolls, the free end drops past his shoe and loops into a heart above the restaurant illustration. On phones, it follows the right margin beside the illustration and family story. [Spaghetti.jsx](src/Spaghetti.jsx) guides the strand between the kitchen photos and the menu, then onto the plate above the reviews. Scrolling back up reverses the motion. With reduced motion enabled, the plate stays in place and the moving strand is omitted.
+One end of a spaghetti strand stays attached to the pasta on the waiter’s tray. As the reader scrolls, the free end drops past his shoe and loops into a heart above the restaurant illustration. On phones, it follows the right margin beside the family story and lands on a plate at the top of La cucina. On larger screens, [Spaghetti.jsx](src/Spaghetti.jsx) guides it between the kitchen photos and the menu, then onto the plate above the reviews. Scrolling back up reverses the motion. With reduced motion enabled, the plate stays in place and the moving strand is omitted.
 
 The terrace starts as an ink sketch. When a quarter of the illustration is visible, washes of wine red and green spread underneath the lines over 2.4 seconds. The animation resets only after the artwork leaves the viewport. With reduced motion enabled, the finished watercolor appears immediately.
 

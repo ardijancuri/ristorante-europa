@@ -28,8 +28,6 @@ function route(home, plate, origin) {
   const start = waiter.offsetTop + origin.offsetTop
   const story = home.querySelector('.story').offsetTop
   const kitchen = home.querySelector('.kitchen').offsetTop
-  const reviews = home.querySelector('.reviews').offsetTop
-  const photo = home.querySelector('.photographs')
   const dish = plate.getBoundingClientRect()
   const finish = dish.top - top + dish.height * .3
   const endX = dish.left + dish.width * .565
@@ -49,18 +47,13 @@ function route(home, plate, origin) {
 
   if (mobile) {
     const art = home.querySelector('.watercolor')
-    const tabs = home.querySelector('.dish-list')
     const side = w * .031
-    const photoBottom = photo.offsetTop + photo.offsetHeight
-    const gap = tabs.offsetTop - photoBottom
-    const left = Math.min(w * .081, photo.offsetLeft * .4)
-    const right = (w + tabs.offsetLeft + tabs.offsetWidth) / 2
     const span = clamp(w * .227, 76, 108)
     const crossX = w * .5
     const crossY = story + span * 1.04
 
     // Sweep out of the heart into the right margin of the illustration
-    // and the story, then return to the left below the last link.
+    // and the story, then arc under the last link onto the plate.
     points.push(
       [Math.max(side * 1.7, lip * .63), start + size * .39, swing * .65],
       [side * 1.65, waiter.offsetTop + size * .93, 3],
@@ -76,25 +69,11 @@ function route(home, plate, origin) {
       [w - side * 1.08, art.offsetTop + art.offsetHeight * .15, 2],
       [w - side, art.offsetTop + art.offsetHeight * .6, 2],
       [w - side * 1.48, art.offsetTop + art.offsetHeight + 60, 3],
-      [w - side, kitchen - 260, 3],
-      [w - side * 1.3, kitchen - 131, 3],
-      [w * .84, kitchen - 52, 3],
-      [w * .48, kitchen - 16, 4],
-      [w * .18, kitchen + 5, 3],
-      [side * 1.6, kitchen + 33, 3],
-      [side * 1.14, kitchen + 70, 2],
-      // Cross between the stacked photos and menu on phones.
-      [side * 1.21, photo.offsetTop - 26, 2],
-      [left, photo.offsetTop + photo.offsetHeight * .35, 3],
-      [left, photoBottom - 10, 2],
-      [w * .17, photoBottom + gap * .5, 2],
-      [w * .49, photoBottom + gap * .63, 3],
-      [right - w * .14, photoBottom + gap * .67, 2],
-      [right - 4, tabs.offsetTop - 9, 1],
-      [right, tabs.offsetTop + 25, 1],
-      [right, tabs.offsetTop + tabs.offsetHeight * .8, 2],
-      [w * .87, reviews - 114, 3],
-      [w * .62, finish - 46, 3],
+      [w - side, kitchen - 286, 3],
+      [w - side * 1.3, kitchen - 150, 3],
+      [w * .89, kitchen - 93, 3],
+      [mix(endX, w, .3), finish - 41, 2],
+      [endX + 12, finish - 21, 1],
     )
   } else {
     const art = home.querySelector('.story-art')
@@ -110,6 +89,8 @@ function route(home, plate, origin) {
 
     // Both columns move when the viewport changes. Allow for the back
     // print's rotation when calculating the open space between them.
+    const reviews = home.querySelector('.reviews').offsetTop
+    const photo = home.querySelector('.photographs')
     const menu = home.querySelector('.kitchen-copy')
     const menuEdge = menu.offsetLeft + menu.offsetWidth
     const photoEdge = photo.offsetLeft - photo.offsetWidth * .1
@@ -143,8 +124,7 @@ function route(home, plate, origin) {
   for (const [x, y] of turns) {
     points.push([endX + x * plate.offsetWidth, finish + y * plate.offsetWidth, 0])
   }
-  // A wide, stacked layout has a long sideways crossing under the photos.
-  // Give it less scroll distance on short screens to keep the tip in view.
+  // Give sideways curves less scroll distance on short screens to keep the tip in view.
   const arcWeight = mobile ? Math.min(.46, innerHeight / w * .25) : .46
   const heartWeight = Math.min(.32, innerHeight / w * .64)
   const { samples, crossing } = trace(points, arcWeight, heartWeight)

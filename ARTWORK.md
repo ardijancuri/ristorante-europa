@@ -8,7 +8,7 @@ The illustrations were created with the built-in image generation tool, then exp
 | [marktplatz-ink.webp](public/marktplatz-ink.webp) | Transparent pen sketch of the Herbolzheim building and terrace |
 | [marktplatz-watercolor.webp](public/marktplatz-watercolor.webp) | Transparent wash beneath the original pen drawing, animated in [Watercolor.jsx](src/Watercolor.jsx) |
 | [service-ink.webp](public/service-ink.webp) | Waiter’s hand and covered serving tray on the menu page |
-| [spaghetti.webp](public/spaghetti.webp) | Plate above the guest reviews. [Spaghetti.jsx](src/Spaghetti.jsx) animates the strand connecting it to the waiter’s tray. |
+| [spaghetti.webp](public/spaghetti.webp) | Plate above La cucina on phones and above the reviews on larger screens. [Spaghetti.jsx](src/Spaghetti.jsx) animates the strand connecting it to the waiter’s tray. |
 | [logo.png](public/logo.png) | Original logo, tinted with CSS |
 | [grain.webp](public/grain.webp) | Paper texture |
 | [Print.jsx](src/Print.jsx) | Family seal and typographic ornaments |

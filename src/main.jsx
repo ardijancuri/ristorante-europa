@@ -126,6 +126,7 @@ function Kitchen() {
   const [active, setActive] = useState(0)
 
   return <section id="kueche" className="kitchen" aria-labelledby="kitchen-title">
+    <img className="landing-dish" alt="" src="/spaghetti.webp" width="960" height="480" loading="lazy"/>
     <div className="kitchen-copy">
       <div className="kitchen-heading">
         <Label>{t.favourites}</Label>
@@ -163,7 +164,6 @@ function Reviews() {
       const delta = origin.current - e.changedTouches[0].clientX
       if (Math.abs(delta) > 70) turn(Math.sign(delta))
     }}>
-    <img className="landing-dish" alt="" src="/spaghetti.webp" width="960" height="480" loading="lazy"/>
     <Label>{t.reviewTitle}</Label>
     <a className="stars" href={maps} target="_blank" rel="noreferrer" aria-label={t.rating}>
       {Array.from({length: 5}, (_, i) => <Star size={23} key={i} fill="currentColor" strokeWidth={1}/>)}
