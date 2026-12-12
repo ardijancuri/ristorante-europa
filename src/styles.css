@@ -236,6 +236,8 @@ nav a {
   transform: translateX(-50%);
   pointer-events: none;
 }
+.waiter-print { width: 100%; height: 100%; position: relative }
+.pasta-origin { position: absolute; top: 19.8%; left: 6.5% }
 .waiter img {
   height: 100%;
   width: 100%;
@@ -351,7 +353,12 @@ nav a {
 }
 
 /* Reviews and address */
-.reviews { text-align: center; padding: 7.8vw var(--margin) }
+.reviews {
+  position: relative;
+  text-align: center;
+  padding: max(82px, 7.8vw) var(--margin) 7.8vw;
+  scroll-margin-top: max(66px, 7vw);
+}
 .stars { display: flex; justify-content: center; width: fit-content; gap: .42em; color: var(--red); margin: 2.65vw auto 1.4vw; transition: color .25s }
 .stars svg { width: clamp(17px,1.4vw,32px) }
 .stars:is(:hover, :focus-visible) { color: var(--green) }
@@ -413,7 +420,7 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
 @media (prefers-reduced-motion: no-preference) {
   .poster .label { animation: appear .65s var(--ease) backwards }
   .masthead { animation: print .95s .04s var(--ease) backwards }
-  .waiter img { animation: arrive 1.05s .19s var(--ease) backwards }
+  .waiter-print { animation: arrive 1.05s .19s var(--ease) backwards }
   .invitation p, .invitation .underlined { animation: appear .75s .34s var(--ease) backwards }
   .invitation .underlined { animation-delay: .44s }
   .stamp { animation: settle .62s .61s var(--ease) backwards }
@@ -427,7 +434,8 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
       animation-timeline: --photos;
       animation-range: entry 0% cover 42%;
     }
-    @keyframes pass { to { translate: -18% 0 } }
+    /* Leave space for the strand to loop around the tray on narrow screens. */
+    @keyframes pass { 50%, to { translate: max(-9%, 56% - 50vw) 0 } }
     @keyframes turn { to { transform: rotate(55deg) } }
     .waiter, .stamp-letters {
       animation: pass linear both;
@@ -537,9 +545,11 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .invitation .underlined { font-size: 12px; margin-top: 13px }
   .seal { top: 40.25%; left: 83.5%; width: min(18.7vw,99px) }
   .checks { --square: 9px }
-  .story { padding: 72px 0; grid-template-columns: minmax(0, 1fr); gap: 42px }
+  .story { padding: 72px 7vw; grid-template-columns: minmax(0, 1fr); gap: 42px }
+  @media (prefers-reduced-motion: no-preference) {
+    .story { padding-top: clamp(120px, 34vw, 152px) }
+  }
   .story-art a { margin-top: 15px }
-  .story-text { padding-inline: 7vw }
   .story-text h2 { font-size: clamp(56px,14vw,79px) }
   .story-text p { font-size: 16px }
   .story-text .underlined { margin-top: 8px }
@@ -550,7 +560,7 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .kitchen .fleur:first-child { display: block }
   .kitchen h2 { font-size: clamp(42px,13.5vw,76px); margin: .35em 0 .92em }
   .kitchen .underlined { margin-top: 21px; justify-self: center }
-  .photographs { grid-row: 2; width: min(76%, 375px, 35svh); margin-bottom: clamp(28px, 4.5svh, 42px) }
+  .photographs { grid-row: 2; width: min(76%, 375px, 35svh); margin-bottom: clamp(60px, 8svh, 76px) }
   .photographs button { aspect-ratio: 1.03 }
   .dish-list {
     display: grid;
@@ -589,7 +599,7 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .dish-caption, .selected .dish-caption { grid-area: 2/1/3/-1; grid-template-rows: 1fr; align-items: start }
   .dish-caption[aria-hidden=true] { pointer-events: none; visibility: hidden }
   .dish-caption p { margin: 0 auto; text-align: center; text-wrap: balance; max-width: min(100%, 24em); font-size: 15px }
-  .reviews { padding: 68px var(--margin) }
+  .reviews { padding-bottom: 68px }
   .stars { margin: 28px auto 16px }
   .quote-area { min-height: 246px }
   blockquote { font-size: clamp(29px,7.4vw,36px) }
@@ -630,7 +640,46 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
   .mobile-nav nav a { font-size: clamp(29px, min(6.1vw, 10.25svh), 48px); padding-block: .16em }
   .mobile-contact { align-self: center; gap: 5px }
 }
+/* A single strand travels from the tray to the top of the reviews. */
+.home { position: relative }
+@media (max-width: 740px) {
+  .kitchen { padding-bottom: 134px }
+}
+.spaghetti-thread, .landing-dish {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+  z-index: 3;
+}
+.spaghetti-thread {
+  inset: 0;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  font-size: clamp(4.9px, .52vw, 10px);
+}
+.spaghetti-outline { stroke: #28221b; stroke-width: var(--strand) }
+.spaghetti-center { stroke: #f7f1e3; stroke-width: calc(var(--strand) * .61) }
+.spaghetti-hatching {
+  stroke: #28221b;
+  stroke-width: calc(var(--strand) * .105);
+  stroke-dasharray: .5em .34em .12em .35em .25em 2.7em 1.1em 1.8em;
+  translate: calc(var(--strand) * -.16) calc(var(--strand) * .14);
+  opacity: .48;
+}
+.landing-dish {
+  top: 0;
+  left: 50%;
+  translate: -50% -57%;
+  width: clamp(166px, 17.5vw, 340px);
+  filter: url('#waiter-ink');
+}
 @media (prefers-reduced-motion: reduce) {
+  .spaghetti-thread > :is(g, use) { display: none }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important }
 }
 @media (forced-colors: active) {

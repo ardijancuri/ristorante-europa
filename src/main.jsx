@@ -8,6 +8,7 @@ import { phone, email, instagram, maps, dishes, reviewers } from './details'
 import Panels, { panelNames } from './Panels'
 import MenuBook from './MenuBook'
 import Watercolor from './Watercolor'
+import Spaghetti from './Spaghetti'
 import './styles.css'
 
 const menuPage = /^\/speisekarte(?:\/index\.html|\/)?$/.test(location.pathname)
@@ -88,14 +89,17 @@ function Poster() {
       </svg>
     </h1>
     <div className="waiter">
-      <img alt="" fetchPriority="high" src="/cameriere-ink.webp" width="1254" height="1254"
-        srcSet="/cameriere-ink-small.webp 760w, /cameriere-ink.webp 1254w" sizes="(max-width: 740px) 75vw, 38vw"/>
+      <div className="waiter-print">
+        <img alt="" fetchPriority="high" src="/cameriere-ink.webp" width="1254" height="1254"
+          srcSet="/cameriere-ink-small.webp 760w, /cameriere-ink.webp 1254w" sizes="(max-width: 740px) 75vw, 38vw"/>
+        <span className="pasta-origin" aria-hidden="true"/>
+      </div>
     </div>
     <div className="invitation">
       <p>{t.hero[0]}<br/><em>{t.hero[1]}</em></p>
       <a className="underlined" href={link('/speisekarte/')}>{t.viewMenu} <Arrow/></a>
     </div>
-    <a className="seal" href="#geschichte" aria-label={`Herbolzheim – ${t.family} – ${t.since} 2003 – ${t.story}`}><Stamp/></a>
+    <a className="seal" href="#geschichte" aria-label={`Herbolzheim – Europa – ${t.since} 2003 – ${t.story}`}><Stamp/></a>
     <div className="checks" aria-hidden="true" />
   </section>
 }
@@ -159,6 +163,7 @@ function Reviews() {
       const delta = origin.current - e.changedTouches[0].clientX
       if (Math.abs(delta) > 70) turn(Math.sign(delta))
     }}>
+    <img className="landing-dish" alt="" src="/spaghetti.webp" width="960" height="480" loading="lazy"/>
     <Label>{t.reviewTitle}</Label>
     <a className="stars" href={maps} target="_blank" rel="noreferrer" aria-label={t.rating}>
       {Array.from({length: 5}, (_, i) => <Star size={23} key={i} fill="currentColor" strokeWidth={1}/>)}
@@ -286,12 +291,13 @@ function App() {
   return <>
     <div id="start"/>
     <Header/>
-    <main>
+    <main className={menuPage ? undefined : 'home'}>
       {menuPage ? <MenuBook/> : <>
         <Poster/>
         <Story/>
         <Kitchen/>
         <Reviews/>
+        <Spaghetti/>
       </>}
     </main>
     <Footer/>

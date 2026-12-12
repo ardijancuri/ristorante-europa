@@ -50,7 +50,7 @@ export function Stamp() {
     <g className="stamp-letters">
       <text textAnchor="middle" fontSize="15" letterSpacing="2.15" fontWeight="640">
         <textPath href="#stamp-top" startOffset="50%">HERBOLZHEIM</textPath>{' '}
-        <textPath href="#stamp-bottom" startOffset="50%">{t.family.toUpperCase()}</textPath>
+        <textPath href="#stamp-bottom" startOffset="50%" letterSpacing="5">EUROPA</textPath>
       </text>
       <path d="M20 81q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9m140 0q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9"/>
     </g>
