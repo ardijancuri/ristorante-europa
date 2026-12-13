@@ -181,26 +181,25 @@ nav a {
   translate: -50% 0;
   background: var(--cream);
   border: 1px solid var(--line);
-  border-radius: 15px;
+  border-radius: 28px;
   padding: 5px;
-  width: clamp(158px, 12vw, 236px);
+  width: 7.2em;
   box-shadow: 0 8px 24px #341d151c;
   font-size: clamp(15px,1.04vw,22px);
   animation: appear .25s var(--ease) backwards;
 }
 .language-list button {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  display: block;
+  text-align: center;
   padding: .65em .85em;
   width: 100%;
   min-height: 44px;
-  border-radius: 10px;
+  border-radius: 22px;
   transition: background-color .2s;
 }
-.language-list button[aria-pressed=true] { font-weight: 660; color: var(--green) }
-.language-list button:is(:focus-visible,:hover) { background: #1c433613; color: var(--green); outline-offset: -2px }
-.language-list button svg { width: 1.15em }
+.language-list button[aria-pressed=true] { background: var(--red); color: var(--cream); font-weight: 660 }
+.language-list button[aria-pressed=false]:is(:focus-visible,:hover) { background: #1c433613; color: var(--green) }
+.language-list button:focus-visible { outline-offset: -4px }
 
 /* Frontispiece */
 .poster {

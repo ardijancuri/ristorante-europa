@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react'
-import { Check, ChevronDown, Globe2 } from 'lucide-react'
+import { ChevronDown, Globe2 } from 'lucide-react'
 import { languages, useLanguage } from './language'
 
 function Choices({compact, onSelect}) {
@@ -9,7 +9,6 @@ function Choices({compact, onSelect}) {
       aria-label={compact ? code.toUpperCase() + ' – ' + name : undefined}
       onClick={() => { changeLanguage(code); onSelect?.() }}>
       {compact ? code.toUpperCase() : name}
-      {!compact && code === lang && <Check size={16} aria-hidden="true"/>}
     </button>
   )
 }
