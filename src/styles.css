@@ -46,6 +46,11 @@ body::after {
   mix-blend-mode: multiply;
   opacity: .054;
 }
+/* Keep the paper grain on the full page while mobile browser bars slide away. */
+@media (max-width: 920px), (pointer: coarse) {
+  body { position: relative; min-height: 100vh }
+  body::after { position: absolute }
+}
 button, input, select, textarea { font: inherit; color: inherit }
 button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation }
 button { background: none; border: 0; padding: 0; cursor: pointer }
