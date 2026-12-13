@@ -1,6 +1,6 @@
 # Ristorante Europa artwork
 
-The illustrations were created with the built-in image generation tool, then exported to WebP. The original restaurant logo and food photographs come from [Ristorante Europa](https://www.ristorante-europa.com/). The building illustration uses the restaurant's [terrace photograph](https://static.wixstatic.com/media/63cf32_14238858716a406ca97ea51bc369112b~mv2.jpg) as a visual reference. The final drawing combines two drafts of the terrace, one loose and one more detailed. The revised waiter uses the new building illustration as a style reference and the previous waiter for his pose. He is a fictional character. The menu illustration uses the waiter's pen strokes, ink shadows and ivory highlights. The black-and-white spaghetti plate was drawn with the waiter as a style reference. The illustrations have transparent backgrounds.
+The illustrations were created with the built-in image generation tool, then exported to WebP. The logo and reference photographs come from [Ristorante Europa](https://www.ristorante-europa.com/). The building illustration uses the restaurant's [terrace photograph](https://static.wixstatic.com/media/63cf32_14238858716a406ca97ea51bc369112b~mv2.jpg) as a visual reference. The final drawing combines two drafts of the terrace, one loose and one more detailed. The revised waiter uses the new building illustration as a style reference and the previous waiter for his pose. He is a fictional character. The menu illustration uses the waiter's pen strokes, ink shadows and ivory highlights. The black-and-white spaghetti plate was drawn with the waiter as a style reference. The illustrations have transparent backgrounds.
 
 | Asset | Use |
 | --- | --- |
@@ -12,6 +12,53 @@ The illustrations were created with the built-in image generation tool, then exp
 | [logo.png](public/logo.png) | Original logo, tinted with CSS |
 | [grain.webp](public/grain.webp) | Paper texture |
 | [Print.jsx](src/Print.jsx) | Family seal and typographic ornaments |
+
+## House favourites
+
+The built-in image generation tool used the restaurant’s [three original photos](artwork/food/) as subject and plating references. The new images illustrate the dishes. They are not photographs taken at the restaurant. The pizza includes Parma ham as listed for item 88.
+
+| Dish | Reference | Full size | Small |
+| --- | --- | --- | --- |
+| Bruschetta | [Original](artwork/food/bruschetta.webp) | [AVIF](public/kitchen/bruschetta.avif) · [WebP](public/kitchen/bruschetta.webp) | [AVIF](public/kitchen/bruschetta-small.avif) · [WebP](public/kitchen/bruschetta-small.webp) |
+| Pizza Rucola | [Original](artwork/food/pizza.webp) | [AVIF](public/kitchen/pizza.avif) · [WebP](public/kitchen/pizza.webp) | [AVIF](public/kitchen/pizza-small.avif) · [WebP](public/kitchen/pizza-small.webp) |
+| Tartufo | [Original](artwork/food/tartufo.webp) | [AVIF](public/kitchen/tartufo.avif) · [WebP](public/kitchen/tartufo.webp) | [AVIF](public/kitchen/tartufo-small.avif) · [WebP](public/kitchen/tartufo-small.webp) |
+
+The full images are 1122 × 1402 pixels. The smaller files are 776 × 970. The gallery chooses a size based on the layout and display density, with WebP available for browsers without AVIF support.
+
+### Generation prompts
+
+Each image used the shared direction followed by the prompt for that dish.
+
+```text
+Generate a new high resolution, photorealistic editorial food photograph for an Italian family restaurant's printed menu photo collection. Image 1 is the restaurant's real reference for this particular dish, ingredients, portion, crockery and plating. Re-shoot this dish in beautiful light, keeping its identity. Vertical 4:5 portrait, maximum quality, one photograph edge to edge. Compose for both a portrait print and a centered square crop with the food in the middle. No frame, lettering, logos, collage, people or hands.
+Visual direction for the set: An intimate Italian trattoria at a sunlit lunch table. Soft, directional natural window light from high upper left with gentle warm highlights, open luminous shadows angled to the lower right, off-white linen tablecloth with a subtle woven damask pattern and one or two natural creases. Real tactile texture in focus, quiet surroundings. Rich natural colour, clear deep reds and lively greens where present, neutral whites, hint of warm analog 35mm film character, finely resolved. A thoughtful food magazine photograph with a sense of life, never a commercial CGI render. Use a normal short telephoto lens, enough depth of field for the main ingredients to stay sharply defined. Imperfect hand-made details, real optical falloff, no extreme blur, no harsh flash, no orange cast, no plastic or waxy surfaces, no HDR, no artificial-looking sparkle.
+```
+
+#### Bruschetta
+
+```text
+The dish is the restaurant's bruschetta. From a 50-degree elevated three-quarter angle, give us a beautiful close view of the whole group of five small oval slices of rustic golden toasted Italian bread, each with a generous mound of irregular hand-diced juicy ripe red tomatoes tossed with garlic and a touch of olive oil. Little fine flecks of white cheese and a fresh green basil leaf atop each toast as in the photo. A few small whole red cherry tomatoes and a very light bed of rocket peeking out in the spaces. Preserve the large round white porcelain plate and its sparse short decorative dark balsamic brush dashes around the rim. Let the toast shapes overlap a little, angled naturally, one in front in exquisitely crisp focus showing the lightly charred crust and airy crumb. The five toasts should all read clearly in a loosely composed group, naturally different in size. Food takes up most of the frame with the outer plate rim gently cropped at the left and right and some linen visible above and below. Keep the camera close. No additional garnishes, cutlery or side dishes.
+```
+
+#### Bruschetta exposure adjustment
+
+The built-in image generation tool used the first bruschetta image for a second pass with softer highlights.
+
+```text
+Edit the supplied bruschetta photograph. This is a subtle photographic exposure correction ONLY. The original looks a little too bright. Return exactly this photograph with the exposure gently lowered by about one third of a stop, and soften the high highlights on the white porcelain, white crumbs, glossy tomato pieces and light linen. Aim for roughly 10% lower perceived brightness. Keep sunlight direction, the soft shadow pattern, open shadow detail, neutral white balance, appetizing natural tomato reds, fresh basil greens, and the warm Italian lunch atmosphere. Keep the food crisply detailed, no over-sharpening, no tint, no vignette or moody dark look. Preserve the image composition precisely with no restyling. Same five topped toasts and basil leaves in their existing positions, same tomatoes, garnish, balsamic marks, plate, linen, angle, framing and depth of field. Do not introduce or remove anything. Keep the original 4:5 portrait crop, full bleed, no text, no graphics.
+```
+
+#### Pizza Rucola
+
+```text
+The dish is the restaurant's Pizza Rucola, one whole, unsliced, hand-shaped thin stone-baked pizza. Change to a near-overhead three-quarter view, camera elevated about 62 degrees. Focus on the whole pizza. Frame it large and centered, the circular pizza spans about 94 percent of the width, with the slim round white ceramic plate extending to the side edges, a little soft diagonal shadow on the linen at the very top. The modest narrow raised golden-brown crust is rustic, lightly flour-dusted and slightly blistered as in the reference, with just a few toasted freckles. Let patches of red tomato sauce and melted mozzarella show through, a few thin folds of rosy translucent Parma ham partly tucked under a naturally scattered loose layer of fresh, distinct, narrow lobed rocket leaves, a few juicy halved red cherry tomatoes and wafer-thin broken shavings of pale Parmigiano. Keep the reference's balance of dark green, red and pale ivory toppings, each ingredient clearly legible, arranged casually without patterns. No enormous puffy crust, no blackened char, no pepperoni, no basil, no extra props, no black empty space. Crisp microdetail on the leaves, Parmesan and crust.
+```
+
+#### Tartufo
+
+```text
+The dish is Tartufo, a single, round traditional Italian chocolate ice cream truffle on the same warm ochre-speckled stoneware dessert plate with a darker thin brown rim. Remove the large foreground cocktail glass entirely, leaving a beautifully unobstructed view. Intimate close-up at about 43 degrees above the table. The whole cocoa-dusted dome is the large centered focal point, nearly half of the frame width, deep chocolate with very finely textured matte cocoa and a few thin glossy dark chocolate sauce lines on top. Keep the restaurant's real plating, a small amount of freshly piped white whipped cream behind to the left with a few hand-drizzled narrow ribbons of chocolate sauce, two small fresh orange half slices with peel along the front of the plate, and a single real silver dessert spoon resting diagonally at the near left, handle extending out of frame. The plate fills the width and is cropped slightly on either side. Make the textures of fine cocoa powder, a slight softening of ice cream at the base, glossy sauce and fresh translucent orange pulp beautifully clear and realistic. This should be an intact Italian gelato dessert, no scooped-out interior, no cake, berries, mint, added garnishes, other food or drinks.
+```
 
 ## Waiter prompt
 

@@ -124,6 +124,7 @@ function Story() {
 function Kitchen() {
   const { t, link } = useLanguage()
   const [active, setActive] = useState(0)
+  const photoSizes = '(max-width: 740px) min(65vw, 360px, 34svh), (max-width: 1100px) 34vw, 31vw'
 
   return <section id="kueche" className="kitchen" aria-labelledby="kitchen-title">
     <img className="landing-dish" alt="" src="/spaghetti.webp" width="960" height="480" loading="lazy"/>
@@ -144,8 +145,12 @@ function Kitchen() {
     </div>
     <div className="photographs">
       <button type="button" aria-label={t.nextDish + ' ' + dishes[active].name} onClick={() => setActive((active + 1) % dishes.length)}>
-        {dishes.map(({name, file}, i) => <img key={name} src={'/' + file + '.webp'} alt={name} loading="lazy"
-          data-layer={(i - active + dishes.length) % dishes.length} aria-hidden={i !== active}/>)}
+        {dishes.map(({name, file}, i) => <picture key={file}>
+          <source type="image/avif" sizes={photoSizes} srcSet={`/kitchen/${file}-small.avif 776w, /kitchen/${file}.avif 1122w`}/>
+          <img src={`/kitchen/${file}.webp`} alt={name} loading="lazy" width="1122" height="1402"
+            sizes={photoSizes} srcSet={`/kitchen/${file}-small.webp 776w, /kitchen/${file}.webp 1122w`}
+            data-layer={(i - active + dishes.length) % dishes.length} aria-hidden={i !== active}/>
+        </picture>)}
       </button>
     </div>
   </section>

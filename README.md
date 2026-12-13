@@ -50,7 +50,7 @@ For legacy URLs including `/events` and `/impressum`, configure the host to fall
 
 ## Content
 
-- [Original homepage](https://www.ristorante-europa.com/) supplied the logo, venue details, three food photographs, family history and guest comments. The artwork is documented in [ARTWORK.md](ARTWORK.md).
+- The [original homepage](https://www.ristorante-europa.com/) supplied the logo, venue details, family history, guest comments and three food photographs. The House favourites gallery uses [AI-generated images based on those photos](ARTWORK.md#house-favourites).
 - The [restaurant menu](https://www.ristorante-europa.com/speisekarte) supplied 147 entries in `src/menu.json`, with 138 listed prices and nine unpriced recommendations. The searchable page displays six categories, with a custom picker and search button on small screens. `src/additives.json` contains the numbered legend. Update these files when the menu changes.
 - The restaurant accepts reservations and takeaway orders by phone. The [event inquiry](https://www.ristorante-europa.com/events) has been adapted to prepare a draft for the guest's email app. Guests can also copy the draft into webmail. Only the guest's email client sends messages.
 - Contact links, dish image names and reviewer names live in `src/details.js`. Localised dish summaries and reviews are in `src/siteCopy.js`. The opening hours and business metadata also appear in `index.html`.
