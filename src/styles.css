@@ -290,7 +290,8 @@ nav a {
 }
 .story-art a:hover { color: var(--red); border-color: currentColor }
 .story-text { max-width: 39vw; justify-self: center }
-.story-text h2 { color: var(--red); margin: .34em 0 .38em; line-height: .92 }
+.story-text h2 { color: var(--red); font-size: clamp(45px, 5.45vw, 128px); margin: .34em 0 .38em; line-height: .98 }
+.story-text h2 em { display: block }
 .story-text p { font-size: clamp(16px, 1.19vw, 26px); line-height: 1.62; max-width: 28em; margin: 0 auto 1.1em; text-wrap: pretty }
 .story-text .underlined { margin-top: .8em; color: var(--red) }
 
@@ -552,7 +553,7 @@ footer .round:hover { color: var(--green); background-color: var(--cream) }
     .story { padding-top: clamp(120px, 34vw, 152px) }
   }
   .story-art a { margin-top: 15px }
-  .story-text h2 { font-size: clamp(56px,14vw,79px) }
+  .story-text h2 { font-size: clamp(38px, 12vw, 79px) }
   .story-text p { font-size: 16px }
   .story-text .underlined { margin-top: 8px }
   .kitchen { padding: 78px var(--margin) clamp(44px,7svh,72px); grid-template-columns: 1fr; gap: 0; scroll-margin-top: 66px }

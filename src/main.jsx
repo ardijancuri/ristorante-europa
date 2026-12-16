@@ -113,9 +113,8 @@ function Story() {
     </div>
     <div className="story-text reveal">
       <Label>{t.story}</Label>
-      <h2>{t.storyTitle[0]}<br/><em>{t.storyTitle[1]}</em></h2>
-      <p>{t.history}</p>
-      <p>{t.invitation}</p>
+      <h2>{t.storyTitle[0]} <em>{t.storyTitle[1]}</em></h2>
+      {t.storyParagraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
       <a className="underlined" href="#events">{t.enquire} <Arrow/></a>
     </div>
   </section>
